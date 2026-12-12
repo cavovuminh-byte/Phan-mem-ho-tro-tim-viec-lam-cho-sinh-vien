@@ -1,0 +1,6 @@
+# Cấu hình kết nối Microsoft SQL Server cho StudentJobManagement
+# Sao chép file này thành config/database.properties và điền thông tin đăng nhập thực tế của bạn.
+
+db.url=jdbc:sqlserver://localhost:1433;databaseName=StudentJobManagement;encrypt=true;trustServerCertificate=true;
+db.username=sa
+db.password=YourStrongPasswordHere

@@ -1,0 +1,13 @@
+# Eclipse & Java
+bin/
+*.class
+.settings/
+.metadata/
+*.log
+
+# Config chứa mật khẩu thật (không commit lên Git)
+config/database.properties
+
+# OS files
+Thumbs.db
+.DS_Store
